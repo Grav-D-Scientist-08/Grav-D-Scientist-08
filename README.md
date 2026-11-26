@@ -1,5 +1,5 @@
-<h1 align="center">Hi 👋, I'm Gaurav Bisht</h1>
-<h3 align="center">🚀 Aspiring Data Analyst | AI Builder | Python Enthusiast</h3>
+<h1 align="center">Hi, I'm Gaurav Bisht</h1>
+<h3 align="center">🚀 Data Analyst | AI Builder | Python Enthusiast</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/gaurav-bisht-5ba740284/">
@@ -13,7 +13,7 @@
 
 ---
 
-## 🧠 About Me
+##  About Me
 
 - 🔭 Building AI-powered applications  
 - 🌱 Currently learning **Data Analytics & Machine Learning**  
@@ -25,7 +25,7 @@
 
 ## 🚀 Featured Projects
 
-### 🧠 AI Topic Explainer
+###  AI Topic Explainer
 > Explain any topic with AI (Streaming + Glass UI)
 
 🔗 Live App:  
@@ -36,7 +36,7 @@ https://github.com/Grav-D-Scientist-08/ai_topic_explainer_0.1
 
 ---
 
-### 🐍 Python Error Fixer AI
+###  Python Error Fixer AI
 > Fix Python errors instantly using AI
 
 > Live App:
