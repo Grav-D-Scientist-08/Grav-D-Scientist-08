@@ -65,18 +65,6 @@ https://github.com/Grav-D-Scientist-08/Python_Error_Excute
 
 ---
 
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Grav-D-Scientist-08&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Grav-D-Scientist-08&theme=tokyonight" />
-</p>
-
----
-
 ## 🔥 Current Focus
 
 - 🚀 Building AI SaaS projects  
